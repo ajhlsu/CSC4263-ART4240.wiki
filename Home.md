@@ -4,7 +4,7 @@ Design Document
 About Page  
 -Team  
 -Story  
-Gameplay Page
+Gameplay Page  
 -Basic Gameplay  
 -Movement  
 -Goals  
