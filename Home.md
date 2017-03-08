@@ -1,18 +1,13 @@
-# Patented
-Design Document
+# **Patented**
+## Design Document
 
-About Page  
--Team  
--Story  
-Gameplay Page  
--Basic Gameplay  
--Movement  
--Goals  
--Items  
-Technical Specs  
--Structures to support items  
--Structures to support movement  
-Graphics  
--Concepts  
-Audio  
--Concepts  
+## [About](https://github.com/ajhlsu/CSC4263-ART4240/wiki/About)
+    
+## [Gameplay](https://github.com/ajhlsu/CSC4263-ART4240/wiki/Gameplay) 
+
+## [Technical Specifications](https://github.com/ajhlsu/CSC4263-ART4240/wiki/Technical-Specifications)
+
+## [Graphics](https://github.com/ajhlsu/CSC4263-ART4240/wiki/Graphics) 
+
+## [Audio](https://github.com/ajhlsu/CSC4263-ART4240/wiki/Audio)
+
