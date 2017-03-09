@@ -1,2 +1,2 @@
 # Concepts  
--All the audio used in this game is custom made using Ableton Live 9.
+-All the audio used in this game is custom made using Ableton Live 9. The game itself will have an electric, upbeat feel as to match the theme of Tesla. The music will be produced using a MIDI keyboard and an array of MIDI instruments. The sound effects themselves will be sound bytes also created using a combination of the MIDI instruments. 
