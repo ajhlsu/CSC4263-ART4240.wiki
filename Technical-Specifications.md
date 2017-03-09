@@ -1,4 +1,4 @@
 # Structures to support items  
-C# scripts will be used to code behaviors for various items and powerups, along with enemy behavior.
+Different C# scripts will be used to control the various objects the the player will be able to interact with. Items include weapons, gates/switches, powerups, and extra lives. Simple box colliders will allow the player to pick up items like the weapons and powerups, and colliders along with event triggers will be used to make functional gates and switches. Projectiles will be given colliders to trigger the destruction of an enemy.
 # Structures to support movement  
-Again, C# scripts for character movement and physics. Jump physics will be closely based on _Super Mario Bros._   
+Player movement will be controlled by the keyboard (WASD), along with a jump button, a shoot button, and a use button. Keyboard input will be handled by C# scripting. The game's physics will be closely modeled on _Super Mario Bros._, and will be adjusted from the defaults to provide a more satisfying gamefeel. Enemy movements and behaviors will be controlled by C# scripts, with rudimentary AI.
