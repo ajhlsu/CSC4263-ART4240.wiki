@@ -1,3 +1,5 @@
+## [Home](https://github.com/ajhlsu/CSC4263-ART4240/wiki/Home)  
+
 ## [About](https://github.com/ajhlsu/CSC4263-ART4240/wiki/About)  
 -Team  
 -Story
