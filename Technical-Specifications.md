@@ -1,5 +1,4 @@
 # Structures to support items  
-Scripts for each item functionality-Garrett  
+C# scripts will be used to code behaviors for various items and powerups, along with enemy behavior.
 # Structures to support movement  
-collision stuff?-Garrett  
-Jump physics-Garrett   
+Again, C# scripts for character movement and physics. Jump physics will be closely based on _Super Mario Bros._   
