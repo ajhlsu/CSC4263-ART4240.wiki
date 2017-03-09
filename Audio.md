@@ -1,2 +1,2 @@
 # Concepts  
--Using tool such as Ableton Live 9, a MIDI Keyboard, and an array of MIDI instruments,
+-All the audio used in this game is custom made using Ableton Live 9.
