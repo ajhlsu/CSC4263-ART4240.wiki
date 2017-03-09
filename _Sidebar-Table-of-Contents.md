@@ -9,6 +9,7 @@
 -Movement  
 -Goals  
 -Items  
+-Obstacles & Enemies  
 ## [Technical Specifications](https://github.com/ajhlsu/CSC4263-ART4240/wiki/Technical-Specifications)
 -Structures to support items  
 -Structures to support movement  
